@@ -1,0 +1,125 @@
+{
+ "titulo": "Test de la unidad: creación y edición de contenidos sencillos",
+ "preguntas": [
+  {
+   "p": "Cambias el nombre de foto.png a foto.jpg. ¿Qué ocurre?",
+   "o": [
+    "Pierde la transparencia",
+    "Se comprime con pérdida",
+    "Sigue siendo un PNG: cambiar la extensión no convierte el archivo",
+    "Se convierte en JPG"
+   ],
+   "c": 2,
+   "e": "Para cambiar de formato hay que guardarlo o exportarlo en el nuevo.",
+   "a": "1.2.1"
+  },
+  {
+   "p": "Quieres enviar la carta para que se lea igual en cualquier móvil y no se modifique. ¿En qué formato?",
+   "o": [
+    "TXT",
+    "ODT",
+    "PDF",
+    "DOCX"
+   ],
+   "c": 2,
+   "e": "Para editar, DOCX u ODT; para leer o imprimir, PDF.",
+   "a": "1.2.3"
+  },
+  {
+   "p": "Al abrir un archivo ves «AÃ±o» en lugar de «Año». ¿Qué ha pasado?",
+   "o": [
+    "El archivo está dañado sin remedio",
+    "Es un virus",
+    "Falta la fuente",
+    "Un texto en UTF-8 se ha leído con otra codificación"
+   ],
+   "c": 3,
+   "e": "Ábrelo indicando la codificación correcta y guárdalo en UTF-8.",
+   "a": "1.3.1"
+  },
+  {
+   "p": "¿En qué orden conviene preparar un documento?",
+   "o": [
+    "Dar formato, escribir y configurar la página",
+    "Insertar imágenes, escribir y guardar",
+    "Configurar la página, escribir el texto y dar formato",
+    "Escribir, imprimir y configurar"
+   ],
+   "c": 2,
+   "e": "Cambiar márgenes o papel al final descoloca todo.",
+   "a": "1.3.2"
+  },
+  {
+   "p": "¿Qué diferencia hay entre «Guardar como» y «Exportar como PDF»?",
+   "o": [
+    "Guardar como crea otro archivo editable; exportar genera una versión para leer sin cambiar el original",
+    "Guardar como solo sirve para PDF",
+    "Ninguna",
+    "Exportar borra el original"
+   ],
+   "c": 0,
+   "e": "Exportar produce una copia en otro formato para enviar o publicar.",
+   "a": "1.3.4"
+  },
+  {
+   "p": "¿Qué formato elegirías para el logotipo de una tienda?",
+   "o": [
+    "SVG, porque es vectorial y se ve nítido a cualquier tamaño",
+    "BMP",
+    "GIF",
+    "JPG de calidad 20"
+   ],
+   "c": 0,
+   "e": "Logotipos e iconos, en vectorial; fotos, en mapa de bits.",
+   "a": "1.4.2"
+  },
+  {
+   "p": "Una foto de 3000 x 2000 píxeles se va a publicar en redes. ¿Qué haces?",
+   "o": [
+    "Enviarla tal cual en PNG",
+    "Convertirla a GIF",
+    "Reducirla a unos 1080 píxeles de ancho y guardarla en JPG",
+    "Ampliarla a 6000 píxeles"
+   ],
+   "c": 2,
+   "e": "La versión reducida pesa veinte veces menos y se ve igual en el móvil.",
+   "a": "1.4.5"
+  },
+  {
+   "p": "¿Por qué conviene quitar los metadatos de una foto hecha en casa antes de publicarla?",
+   "o": [
+    "Porque reducen la calidad",
+    "Porque pueden incluir las coordenadas GPS del lugar",
+    "Porque ocupan la mitad del archivo",
+    "Porque impiden abrirla en el móvil"
+   ],
+   "c": 1,
+   "e": "La ubicación puede revelar dónde vives.",
+   "a": "1.4.8"
+  },
+  {
+   "p": "¿Qué indica la extensión .mp4 de un vídeo?",
+   "o": [
+    "El contenedor, no necesariamente el códec",
+    "Que es de 4K",
+    "Que no tiene sonido",
+    "Que dura menos de cuatro minutos"
+   ],
+   "c": 0,
+   "e": "El contenedor reúne vídeo, audio y subtítulos con sus códecs.",
+   "a": "1.6.1"
+  },
+  {
+   "p": "Has subido tu tarea a la plataforma, pero aparece como borrador. ¿Qué falta?",
+   "o": [
+    "Pulsar «Enviar para calificar»",
+    "Subirla en formato ZIP",
+    "Cambiar la contraseña",
+    "Cerrar sesión"
+   ],
+   "c": 0,
+   "e": "Hasta que la envías, la entrega queda como borrador.",
+   "a": "1.8.2"
+  }
+ ]
+}

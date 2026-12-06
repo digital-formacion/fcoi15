@@ -1,0 +1,125 @@
+{
+ "titulo": "Test de la unidad: diseño, integración y reelaboración",
+ "preguntas": [
+  {
+   "p": "¿Cuál es el contraste mínimo que piden las pautas WCAG para el texto normal?",
+   "o": [
+    "1,5:1",
+    "21:1",
+    "4,5:1",
+    "3:1 para todo"
+   ],
+   "c": 2,
+   "e": "3:1 se admite solo para títulos grandes.",
+   "a": "2.1.4"
+  },
+  {
+   "p": "¿Qué es el texto alternativo de una imagen?",
+   "o": [
+    "La licencia de la imagen",
+    "El pie de foto con el autor",
+    "El nombre del archivo",
+    "Una descripción breve para quien no puede verla"
+   ],
+   "c": 3,
+   "e": "El nombre del archivo no describe nada.",
+   "a": "2.2.2"
+  },
+  {
+   "p": "Un cartel va a la imprenta a tamaño A4. ¿Qué resolución deben tener las imágenes?",
+   "o": [
+    "Unos 300 ppp al tamaño final",
+    "72 ppp",
+    "La resolución no importa al imprimir",
+    "30 ppp"
+   ],
+   "c": 0,
+   "e": "Para carteles vistos de lejos pueden bastar 150 ppp.",
+   "a": "2.2.3"
+  },
+  {
+   "p": "¿Dónde se escribe lo que vas a decir en una presentación?",
+   "o": [
+    "En cada diapositiva con todo detalle",
+    "En el patrón de diapositivas",
+    "En las notas del orador",
+    "En el pie de página"
+   ],
+   "c": 2,
+   "e": "En pantalla, pocas palabras.",
+   "a": "2.3.1"
+  },
+  {
+   "p": "Cinco planos que suman 21 s se unen con cuatro transiciones de 1 s. ¿Cuánto dura el vídeo?",
+   "o": [
+    "25 s",
+    "16 s",
+    "17 s",
+    "21 s"
+   ],
+   "c": 2,
+   "e": "Las transiciones solapan los planos.",
+   "a": "2.4.2"
+  },
+  {
+   "p": "¿Qué contiene un archivo SRT?",
+   "o": [
+    "La música del vídeo",
+    "Subtítulos numerados con su intervalo de tiempo",
+    "Los ajustes del editor",
+    "El vídeo comprimido"
+   ],
+   "c": 1,
+   "e": "Es texto: número, tiempos y líneas, separados por una línea en blanco.",
+   "a": "2.4.3"
+  },
+  {
+   "p": "En Markdown, ¿qué produce ![Campos al atardecer](foto.jpg)?",
+   "o": [
+    "Una lista",
+    "Un título",
+    "Una imagen con su texto alternativo",
+    "Un enlace"
+   ],
+   "c": 2,
+   "e": "Se convierte en una etiqueta img con el atributo alt.",
+   "a": "2.7.1"
+  },
+  {
+   "p": "Una foto tiene licencia CC BY-NC. ¿Puede usarla el horno en su publicidad?",
+   "o": [
+    "Sí, si la modifica",
+    "Sí, si la reduce de tamaño",
+    "No, porque la publicidad es un uso comercial",
+    "Sí, citando al autor"
+   ],
+   "c": 2,
+   "e": "NC prohíbe el uso comercial.",
+   "a": "2.8.2"
+  },
+  {
+   "p": "¿Qué cuatro datos tiene una atribución correcta?",
+   "o": [
+    "Título, fecha, tamaño y formato",
+    "Fuente, cámara, ubicación y fecha",
+    "Autor, precio, licencia y país",
+    "Título, autor, fuente y licencia"
+   ],
+   "c": 3,
+   "e": "Sin licencia ni fuente, la cita está incompleta.",
+   "a": "2.8.4"
+  },
+  {
+   "p": "Publicas un vídeo generado con IA que parece real. ¿Qué debes hacer en la UE?",
+   "o": [
+    "Nada, si es para una tienda",
+    "Indicar que está generado o manipulado artificialmente",
+    "Subirlo en baja resolución",
+    "Ponerle licencia CC0"
+   ],
+   "c": 1,
+   "e": "El Reglamento de IA obliga a revelar las ultrasuplantaciones.",
+   "a": "2.9"
+  }
+ ]
+}

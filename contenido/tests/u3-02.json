@@ -1,0 +1,125 @@
+{
+ "titulo": "Test de la unidad: fabricación digital y programación",
+ "preguntas": [
+  {
+   "p": "¿Qué máquina construye el objeto añadiendo material capa a capa?",
+   "o": [
+    "La fresadora CNC",
+    "La cortadora láser",
+    "El plotter de vinilo",
+    "La impresora 3D"
+   ],
+   "c": 3,
+   "e": "Es fabricación aditiva; las demás son sustractivas.",
+   "a": "3.1"
+  },
+  {
+   "p": "¿Qué formato describe la superficie de un objeto 3D como una malla de triángulos?",
+   "o": [
+    "G-code",
+    "MP4",
+    "SVG",
+    "STL"
+   ],
+   "c": 3,
+   "e": "El laminador convierte el STL en G-code.",
+   "a": "3.1.3"
+  },
+  {
+   "p": "¿Para qué sirve el laminador?",
+   "o": [
+    "Para pintar la pieza",
+    "Para convertir JPG en SVG",
+    "Para descargar modelos",
+    "Para cortar el modelo en capas y generar las órdenes de la impresora"
+   ],
+   "c": 3,
+   "e": "Decide capas, relleno y soportes y genera el G-code.",
+   "a": "3.1.3"
+  },
+  {
+   "p": "En el archivo para la cortadora láser, ¿qué indica el color de cada línea?",
+   "o": [
+    "La velocidad del ventilador",
+    "La operación: corte o grabado",
+    "El material",
+    "El autor del diseño"
+   ],
+   "c": 1,
+   "e": "En el taller del libro, rojo es corte y negro es grabado.",
+   "a": "3.1.4"
+  },
+  {
+   "p": "¿Qué tipo de lenguaje es HTML?",
+   "o": [
+    "Un lenguaje compilado como Java",
+    "Un sistema operativo",
+    "Un formato de imagen",
+    "Un lenguaje de marcado que describe páginas web"
+   ],
+   "c": 3,
+   "e": "Para hacer cálculos en la página se le añade JavaScript.",
+   "a": "3.2.3"
+  },
+  {
+   "p": "¿Qué hace el compilador de Java?",
+   "o": [
+    "Corrige la ortografía",
+    "Traduce el programa a un código que ejecuta la máquina virtual",
+    "Lo convierte en HTML",
+    "Comprime el programa en ZIP"
+   ],
+   "c": 1,
+   "e": "Python, en cambio, se ejecuta con un intérprete.",
+   "a": "3.2.2"
+  },
+  {
+   "p": "¿Por qué el mismo cálculo da 63,17 € en Python y 63,18 € en Java?",
+   "o": [
+    "Porque Python no admite decimales",
+    "Porque cada lenguaje redondea de forma distinta un número que el ordenador no guarda exacto",
+    "Porque Java suma mal",
+    "Porque los precios están mal escritos"
+   ],
+   "c": 1,
+   "e": "Hay que decidir a propósito la regla de redondeo.",
+   "a": "3.2.4"
+  },
+  {
+   "p": "Dividir «calcular un encargo» en «calcular cada línea, sumarlas y aplicar el descuento» es…",
+   "o": [
+    "Descomposición",
+    "Abstracción",
+    "Compilación",
+    "Interpolación"
+   ],
+   "c": 0,
+   "e": "Es la primera idea del pensamiento computacional.",
+   "a": "3.3"
+  },
+  {
+   "p": "¿Qué tres estructuras bastan para construir cualquier algoritmo?",
+   "o": [
+    "Entrada, ventana y botón",
+    "Secuencia, condición y repetición",
+    "Texto, imagen y sonido",
+    "Archivo, carpeta y copia"
+   ],
+   "c": 1,
+   "e": "Con variables para guardar datos.",
+   "a": "3.3"
+  },
+  {
+   "p": "En un entorno de bloques, ¿qué bloque repite instrucciones para cada número de una lista?",
+   "o": [
+    "Para cada elemento… en la lista",
+    "Si… hacer",
+    "Imprimir",
+    "Establecer variable"
+   ],
+   "c": 0,
+   "e": "En cada vuelta, la variable toma el valor siguiente.",
+   "a": "3.4"
+  }
+ ]
+}

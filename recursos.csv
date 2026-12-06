@@ -1,0 +1,7 @@
+codigo;tipo;titulo;destino
+u1-01;Ejecuta;Cuaderno de la unidad: texto, píxeles, formatos de imagen y sonido;lab/lab/index.html?path=u1/u1-01.ipynb
+u1-02;Compruébalo;Test de la unidad: creación y edición de contenidos sencillos;tests/u1-02.json
+u2-01;Ejecuta;Cuaderno de la unidad: contraste, composición y licencias;lab/lab/index.html?path=u2/u2-01.ipynb
+u2-02;Compruébalo;Test de la unidad: diseño, integración y reelaboración;tests/u2-02.json
+u3-01;Ejecuta;Cuaderno de la unidad: algoritmos, bucles y redondeo;lab/lab/index.html?path=u3/u3-01.ipynb
+u3-02;Compruébalo;Test de la unidad: fabricación digital y programación;tests/u3-02.json
